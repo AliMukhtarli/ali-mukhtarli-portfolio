@@ -1,0 +1,10 @@
+{
+  "description": "Showcase your skills and projects with a modern, responsive developer portfolio that highlights your experience and personal brand effectively.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
