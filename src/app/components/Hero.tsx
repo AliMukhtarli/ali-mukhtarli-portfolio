@@ -34,12 +34,12 @@ export function Hero() {
         />
       </div>
 
-      <div className="max-w-7xl mx-auto w-full grid md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-12 items-center relative z-10">
+      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-x-12 gap-y-8 md:gap-y-6 items-center relative z-10">
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="space-y-6"
+          className="md:col-start-1 md:row-start-1"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -50,7 +50,40 @@ export function Hero() {
             <span className="w-2 h-2 bg-cyan-400 rounded-full animate-pulse" />
             <span>{hero.greeting}</span>
           </motion.div>
+        </motion.div>
 
+        <motion.div
+          initial={{ opacity: 0, x: 50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="relative flex items-center justify-center md:col-start-2 md:row-start-1 md:row-span-2"
+        >
+          <motion.div
+            animate={{ y: [0, -12, 0] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            className="relative w-64 h-80 sm:w-72 sm:h-96 lg:w-80 lg:h-[28rem]"
+          >
+            <div className="absolute -inset-4 rounded-[2rem] border border-cyan-500/20" aria-hidden="true" />
+            <div className="absolute -inset-8 rounded-[2.5rem] border border-cyan-500/10 hidden sm:block" aria-hidden="true" />
+            <div className="relative w-full h-full overflow-hidden rounded-[1.75rem] border border-white/10 shadow-2xl shadow-cyan-500/10 bg-white/5">
+              <Image
+                src={personal.photo}
+                alt={personal.photoAlt}
+                fill
+                priority
+                sizes="(max-width: 768px) 256px, 320px"
+                className="object-cover object-[center_18%]"
+              />
+            </div>
+          </motion.div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, x: -50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="space-y-6 md:col-start-1 md:row-start-2"
+        >
           <div className="space-y-4">
             <h1 className="text-4xl sm:text-5xl xl:text-6xl tracking-tight font-semibold leading-[1.08]">
               {hero.line1}
@@ -101,32 +134,6 @@ export function Hero() {
               </motion.a>
             ))}
           </div>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="relative flex items-center justify-center"
-        >
-          <motion.div
-            animate={{ y: [0, -12, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="relative w-64 h-80 sm:w-72 sm:h-96 lg:w-80 lg:h-[28rem]"
-          >
-            <div className="absolute -inset-4 rounded-[2rem] border border-cyan-500/20" aria-hidden="true" />
-            <div className="absolute -inset-8 rounded-[2.5rem] border border-cyan-500/10 hidden sm:block" aria-hidden="true" />
-            <div className="relative w-full h-full overflow-hidden rounded-[1.75rem] border border-white/10 shadow-2xl shadow-cyan-500/10 bg-white/5">
-              <Image
-                src={personal.photo}
-                alt={personal.photoAlt}
-                fill
-                priority
-                sizes="(max-width: 768px) 256px, 320px"
-                className="object-cover object-[center_18%]"
-              />
-            </div>
-          </motion.div>
         </motion.div>
       </div>
 
