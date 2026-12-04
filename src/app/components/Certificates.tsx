@@ -24,7 +24,7 @@ export function Certificates() {
               viewport={{ once: true }}
               transition={{ delay: index * 0.08, duration: 0.45 }}
               whileHover={{ y: -4 }}
-              className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-cyan-500/30 transition-all"
+              className="bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-cyan-500/30 transition-all"
             >
               <Award className="text-cyan-400 mb-4" size={28} aria-hidden="true" />
               <h3 className="text-xl text-white mb-2">{certificate.title}</h3>

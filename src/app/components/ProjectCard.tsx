@@ -28,7 +28,7 @@ export function ProjectCard({
       viewport={{ once: true }}
       transition={{ delay: index * 0.08, duration: 0.5 }}
       whileHover={{ y: -8, transition: { duration: 0.2, delay: 0 } }}
-      className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-cyan-500/30 hover:shadow-xl hover:shadow-cyan-500/10 transition-[border-color,box-shadow] duration-300"
+      className="group bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-cyan-500/30 hover:shadow-xl hover:shadow-cyan-500/10 transition-[border-color,box-shadow] duration-300"
     >
       <div className="relative aspect-video overflow-hidden bg-[#0c1218]">
         {image ? (

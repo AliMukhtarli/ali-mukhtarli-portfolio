@@ -33,7 +33,7 @@ export function Navigation() {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled ? "py-3 backdrop-blur-lg bg-[#0a0a0f]/80" : "py-5 bg-transparent"
+          isScrolled ? "py-3 bg-[#0a0a0f]/95 md:bg-[#0a0a0f]/80 md:backdrop-blur-lg" : "py-5 bg-transparent"
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between gap-6">

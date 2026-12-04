@@ -26,8 +26,112 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .hero-enter-left {
+    animation: hero-enter-left 0.6s ease 0.2s both;
+  }
+
+  .hero-enter-right {
+    animation: hero-enter-right 0.6s ease 0.4s both;
+  }
+
+  .hero-enter-scale {
+    animation: hero-enter-scale 0.5s ease both;
+  }
+
+  .hero-float {
+    animation: hero-float 5s ease-in-out infinite;
+  }
+
+  .hero-rise {
+    animation: hero-rise 0.5s ease backwards;
+  }
+
+  .hero-scroll {
+    animation: hero-scroll-in 0.5s ease 1s both;
+  }
+
+  .hero-scroll-float {
+    animation: hero-scroll-float 2s ease-in-out infinite;
+  }
+}
+
+@keyframes hero-enter-left {
+  from {
+    transform: translateX(-50px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes hero-enter-right {
+  from {
+    transform: translateX(50px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes hero-enter-scale {
+  from {
+    transform: scale(0.9);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hero-scroll-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-scroll-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
   }
 }

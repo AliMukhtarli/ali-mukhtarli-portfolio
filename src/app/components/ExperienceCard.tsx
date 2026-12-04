@@ -39,7 +39,7 @@ export function ExperienceCard({
       <motion.div
         whileHover={{ y: -4 }}
         transition={{ duration: 0.2 }}
-        className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-cyan-500/30 hover:shadow-lg transition-all"
+        className="bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-xl p-6 hover:border-cyan-500/30 hover:shadow-lg transition-all"
       >
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-4">
           <div className="flex-1">

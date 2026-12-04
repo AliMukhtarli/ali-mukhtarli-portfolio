@@ -25,7 +25,7 @@ export function Languages() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.08, duration: 0.4 }}
-              className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl px-5 py-6 hover:border-cyan-500/30 transition-all"
+              className="bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-xl px-5 py-6 hover:border-cyan-500/30 transition-all"
             >
               <div className="text-white text-lg">{language.name}</div>
               <div className={`text-sm mt-1 ${levelClass[language.level] ?? "text-gray-400"}`}>

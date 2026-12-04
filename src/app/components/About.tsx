@@ -61,7 +61,7 @@ export function About() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1, duration: 0.5 }}
                   whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                  className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl px-5 py-5 hover:border-cyan-500/30 transition-[border-color,box-shadow] duration-300"
+                  className="bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-xl px-5 py-5 hover:border-cyan-500/30 transition-[border-color,box-shadow] duration-300"
                 >
                   <Icon className="text-cyan-400 mb-3" size={24} aria-hidden="true" />
                   <div className="text-sm text-gray-400 mb-1">{item.label}</div>

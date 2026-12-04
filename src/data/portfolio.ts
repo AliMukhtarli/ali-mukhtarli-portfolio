@@ -133,11 +133,11 @@ export const projects: ProjectItem[] = [
     sourceUrl: "https://github.com/AliMukhtarli/Miyav",
   },
   {
-    title: "GəlməGetirsinlər",
+    title: "Gəlmə Gətirsinlər",
     description:
       "A React and Express storefront. The homepage is a product marketing layout for Gəlmə Gətirsinlər, with wishlist, cart, checkout, order confirmation, and order tracking pages. Accounts, carts, wishlists, and orders are stored in SQLite, and a guest cart is merged into the account cart after sign-in.",
     image: "/projects/gelmeGetirsinler.png",
-    imageAlt: "GəlməGetirsinlər storefront homepage",
+    imageAlt: "Gəlmə Gətirsinlər storefront homepage",
     imageFit: "cover",
     imagePosition: "left",
     tags: ["React", "React Router", "Vite", "Node.js", "Express", "SQLite"],

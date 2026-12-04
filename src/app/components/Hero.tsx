@@ -35,34 +35,15 @@ export function Hero() {
       </div>
 
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-x-12 gap-y-8 md:gap-y-6 items-center relative z-10">
-        <motion.div
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex justify-center md:justify-start md:col-start-1 md:row-start-1"
-        >
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400"
-          >
+        <div className="hero-enter-left flex justify-center md:justify-start md:col-start-1 md:row-start-1">
+          <div className="hero-enter-scale inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400">
             <span className="w-2 h-2 bg-cyan-400 rounded-full animate-pulse" />
             <span>{hero.greeting}</span>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, x: 50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="relative flex items-center justify-center md:col-start-2 md:row-start-1 md:row-span-2"
-        >
-          <motion.div
-            animate={{ y: [0, -12, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="relative w-64 h-80 sm:w-72 sm:h-96 lg:w-80 lg:h-[28rem]"
-          >
+        <div className="hero-enter-right relative flex items-center justify-center md:col-start-2 md:row-start-1 md:row-span-2">
+          <div className="hero-float relative w-64 h-80 sm:w-72 sm:h-96 lg:w-80 lg:h-[28rem]">
             <div className="absolute -inset-4 rounded-[2rem] border border-cyan-500/20" aria-hidden="true" />
             <div className="absolute -inset-8 rounded-[2.5rem] border border-cyan-500/10 hidden sm:block" aria-hidden="true" />
             <div className="relative w-full h-full overflow-hidden rounded-[1.75rem] border border-white/10 shadow-2xl shadow-cyan-500/10 bg-white/5">
@@ -75,15 +56,10 @@ export function Hero() {
                 className="object-cover object-[center_18%]"
               />
             </div>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, x: -50 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="space-y-6 text-center md:text-left md:col-start-1 md:row-start-2"
-        >
+        <div className="hero-enter-left space-y-6 text-center md:text-left md:col-start-1 md:row-start-2">
           <div className="space-y-4">
             <h1 className="text-2xl sm:text-5xl xl:text-6xl tracking-tight font-semibold leading-tight md:leading-[1.08]">
               {hero.line1}
@@ -123,35 +99,26 @@ export function Hero() {
                 href={social.href}
                 target={social.href.startsWith("http") ? "_blank" : undefined}
                 rel={social.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4 + index * 0.1 }}
                 whileHover={{ y: -4 }}
-                className="w-12 h-12 flex items-center justify-center bg-white/5 hover:bg-cyan-500/20 border border-white/10 hover:border-cyan-500/50 rounded-lg transition-all"
+                style={{ animationDelay: `${0.4 + index * 0.1}s` }}
+                className="hero-rise w-12 h-12 flex items-center justify-center bg-white/5 hover:bg-cyan-500/20 border border-white/10 hover:border-cyan-500/50 rounded-lg transition-colors"
                 aria-label={social.label}
               >
                 <social.icon size={20} className="text-gray-400" aria-hidden="true" />
               </motion.a>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
 
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1, duration: 0.5 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:block"
+      <div
+        className="hero-scroll absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:block"
         aria-hidden="true"
       >
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center pt-2"
-        >
+        <div className="hero-scroll-float w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center pt-2">
           <div className="w-1.5 h-3 bg-cyan-400 rounded-full" />
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
     </section>
   );
 }

@@ -24,7 +24,7 @@ export function SkillBadge({ name, icon: Icon, level, index }: SkillBadgeProps) 
       viewport={{ once: true }}
       transition={{ delay: index * 0.05, duration: 0.3 }}
       whileHover={{ y: -4, transition: { duration: 0.2 } }}
-      className="flex items-center gap-3 bg-white/5 backdrop-blur-sm border border-white/10 rounded-lg px-4 py-3 hover:border-cyan-500/30 hover:shadow-lg transition-all"
+      className="flex items-center gap-3 bg-white/5 md:backdrop-blur-sm border border-white/10 rounded-lg px-4 py-3 hover:border-cyan-500/30 hover:shadow-lg transition-all"
     >
       <Icon size={20} className="text-cyan-400 flex-shrink-0" />
       <div className="flex-1 min-w-0">
