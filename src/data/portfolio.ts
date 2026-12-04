@@ -114,6 +114,7 @@ export interface ProjectItem {
   imageAlt?: string;
   imageFit?: "cover" | "contain";
   imagePosition?: "center" | "left";
+  imageFrame?: "video" | "wide";
   tags: string[];
   sourceUrl: string;
   liveUrl?: string;
@@ -126,7 +127,8 @@ export const projects: ProjectItem[] = [
       "Android and Windows apps for pet walking, adoption, and pet care in Azerbaijan, built on one shared Java core. The product includes walk requests and offers, ratings, live walk tracking, adoption listings, and a desktop admin console.",
     image: "/projects/miyav.png",
     imageAlt: "Miyav Android screen showing pet walk listings",
-    imageFit: "contain",
+    imageFit: "cover",
+    imagePosition: "left",
     tags: ["Java", "Android", "JavaFX", "Supabase"],
     sourceUrl: "https://github.com/AliMukhtarli/Miyav",
   },
@@ -159,6 +161,7 @@ export const projects: ProjectItem[] = [
     image: "/projects/farah.png",
     imageAlt: "FARAH furniture website",
     imageFit: "cover",
+    imageFrame: "wide",
     tags: ["React", "React Router", "Vite", "Framer Motion", "GSAP"],
     sourceUrl: "https://github.com/AliMukhtarli/FARAH",
   },
