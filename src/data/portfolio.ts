@@ -214,6 +214,7 @@ export const leadership: TimelineItem[] = [
   {
     title: "Volunteer Coordinator",
     organization: "ICPC",
+    period: "October 26, 2025",
     achievements: [
       "Served as the main coordinator for volunteers assigned to different rooms during the ICPC competition.",
       "Supervised the volunteers under my responsibility and handled operational issues that arose during the competition.",
@@ -225,6 +226,7 @@ export const leadership: TimelineItem[] = [
   {
     title: "Team Leader",
     organization: "RoboChallenge Azerbaijan",
+    period: "July 13–14, 2026",
     achievements: [
       "Led the largest volunteer team at RoboChallenge Azerbaijan.",
       "Supervised volunteers across the competition hall, including Sumo, Fast Track, and other robotics categories.",
