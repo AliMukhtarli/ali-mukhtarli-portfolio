@@ -179,7 +179,6 @@ export const skillCategories: {
       { name: "React", level: "Intermediate" },
       { name: "Next.js", level: "Beginner" },
       { name: "TypeScript", level: "Beginner" },
-      { name: "Figma", level: "Intermediate" },
     ],
   },
   {
@@ -188,14 +187,17 @@ export const skillCategories: {
       { name: "Java", level: "Intermediate" },
       { name: "OOP", level: "Intermediate" },
       { name: "Android", level: "Beginner" },
-      { name: "Swift", level: "Beginner" },
-      { name: "SwiftUI", level: "Beginner" },
-      { name: "UIKit", level: "Beginner" },
     ],
   },
   {
     category: "Tools",
-    skills: [{ name: "Git", level: "Intermediate" }],
+    skills: [
+      { name: "Git", level: "Intermediate" },
+      { name: "GitHub", level: "Intermediate" },
+      { name: "VS Code", level: "Intermediate" },
+      { name: "Chrome DevTools", level: "Intermediate" },
+      { name: "Figma", level: "Intermediate" },
+    ],
   },
 ];
 

@@ -1,11 +1,11 @@
 "use client";
 
+import type { ComponentType } from "react";
 import { motion } from 'motion/react';
-import { LucideIcon } from 'lucide-react';
 
 interface SkillBadgeProps {
   name: string;
-  icon: LucideIcon;
+  icon: ComponentType<{ size?: number; className?: string }>;
   level?: 'Beginner' | 'Intermediate' | 'Advanced';
   index: number;
 }
