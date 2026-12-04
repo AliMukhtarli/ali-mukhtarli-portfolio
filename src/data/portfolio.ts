@@ -40,22 +40,14 @@ export const about = {
     {
       label: "Current Role",
       value: personal.role,
-      wide: true,
     },
     {
       label: "Location",
       value: personal.location,
-      wide: false,
     },
     {
       label: "Main Stack",
       value: "JavaScript / React / Java",
-      wide: false,
-    },
-    {
-      label: "Education",
-      value: "Khazar University",
-      wide: false,
     },
   ],
 };
