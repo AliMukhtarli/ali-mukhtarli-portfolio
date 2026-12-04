@@ -23,6 +23,9 @@ export const metadata: Metadata = {
     title: `${personal.name} | Junior Software Developer`,
     description: hero.summary,
   },
+  verification: {
+    google: "9KFpd8lsFopSO6ZbLOyVVTsiclkxg1S-rVvFakh-o8Q",
+  },
 };
 
 export const viewport: Viewport = {
