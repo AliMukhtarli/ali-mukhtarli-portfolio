@@ -9,7 +9,7 @@ export function Leadership() {
         <SectionHeader
           label="Community"
           title="Leadership & Volunteering"
-          subtitle="Mentoring and volunteer roles."
+          subtitle="Leadership, team coordination, and event operations."
         />
 
         <div className="relative">

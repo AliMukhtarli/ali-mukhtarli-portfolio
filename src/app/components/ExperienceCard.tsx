@@ -13,6 +13,7 @@ export function ExperienceCard({
   organization,
   location,
   period,
+  current = false,
   achievements = [],
   technologies = [],
   index,
@@ -53,10 +54,19 @@ export function ExperienceCard({
               ) : null}
             </div>
           </div>
-          {period ? (
-            <div className="flex items-center gap-2 text-sm text-gray-500">
-              <Briefcase size={14} aria-hidden="true" />
-              <span>{period}</span>
+          {period || current ? (
+            <div className="flex flex-wrap items-center gap-2 text-sm text-gray-500">
+              {period ? (
+                <>
+                  <Briefcase size={14} aria-hidden="true" />
+                  <span>{period}</span>
+                </>
+              ) : null}
+              {current ? (
+                <span className="px-2.5 py-0.5 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs rounded-md">
+                  Ongoing
+                </span>
+              ) : null}
             </div>
           ) : null}
         </div>

@@ -67,6 +67,7 @@ export interface TimelineItem {
   organization: string;
   location?: string;
   period?: string;
+  current?: boolean;
   achievements?: string[];
   technologies?: string[];
 }
@@ -203,6 +204,7 @@ export const leadership: TimelineItem[] = [
     title: "Education Mentor",
     organization: "DreamStarter",
     period: "October 15, 2025 – Present",
+    current: true,
     achievements: [
       "Led a student-led initiative focused on helping IT students develop practical skills through self-study, mentoring, and real project experience, engaging 153 participants.",
       "Built and coordinated a student community around Khazar University, guiding participants through structured learning paths, practical tasks, and peer collaboration.",
@@ -212,26 +214,56 @@ export const leadership: TimelineItem[] = [
   {
     title: "Volunteer Coordinator",
     organization: "ICPC",
+    achievements: [
+      "Served as the main coordinator for volunteers assigned to different rooms during the ICPC competition.",
+      "Supervised the volunteers under my responsibility and handled operational issues that arose during the competition.",
+      "Managed volunteer breaks and organized rotations for meals, refreshments, and other necessary activities.",
+      "Coordinated participant catering in my assigned area so teams received the correct quantities of food and water.",
+      "Kept operations running smoothly in the areas I was responsible for.",
+    ],
   },
   {
     title: "Team Leader",
     organization: "RoboChallenge Azerbaijan",
+    achievements: [
+      "Led the largest volunteer team at RoboChallenge Azerbaijan.",
+      "Supervised volunteers across the competition hall, including Sumo, Fast Track, and other robotics categories.",
+      "Managed break schedules and coordinated meal-break permissions for the team.",
+      "Joined the award ceremony and coordinated delivery of medals, diplomas, and trophies to the stage for the participating children.",
+    ],
   },
   {
     title: "Supervisor",
     organization: "World Judo Championships 2026",
     location: "Azerbaijan",
-    period: "2026",
+    period: "October 29, 2026",
     achievements: [
       "Worked as a Supervisor at the World Judo Championships held in Azerbaijan in 2026.",
+      "Led and supervised a team of approximately 25 people.",
+      "Coordinated the team members under my supervision and oversaw their assigned responsibilities.",
     ],
   },
   {
     title: "Staff",
     organization: "AFFA",
-    period: "Ongoing",
+    period: "October 4, 2026 – Present",
+    current: true,
     achievements: [
-      "Currently working as a Staff member at AFFA.",
+      "Currently working as Staff on the Gate Staff team at AFFA.",
+      "Monitor and oversee gate operations during national team matches.",
+      "Contribute to event organization, access control, and smooth match-day operations.",
+    ],
+  },
+  {
+    title: "Workforce",
+    organization: "Baku City Circuit (BCC)",
+    period: "October 14, 2026 – Present",
+    current: true,
+    achievements: [
+      "Currently working on the Workforce team at Baku City Circuit.",
+      "Support football event operations for all participating teams. I have assisted Sabah FC match operations, and the same workforce responsibilities cover the other teams.",
+      "The workforce operation primarily supports UEFA Champions League matches and also assists with other relevant team matches.",
+      "Contribute to the organization and operational coordination of these football events.",
     ],
   },
 ];
