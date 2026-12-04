@@ -39,7 +39,7 @@ export function Hero() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="md:col-start-1 md:row-start-1"
+          className="flex justify-center md:justify-start md:col-start-1 md:row-start-1"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -82,23 +82,23 @@ export function Hero() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="space-y-6 md:col-start-1 md:row-start-2"
+          className="space-y-6 text-center md:text-left md:col-start-1 md:row-start-2"
         >
           <div className="space-y-4">
-            <h1 className="text-4xl sm:text-5xl xl:text-6xl tracking-tight font-semibold leading-[1.08]">
+            <h1 className="text-2xl sm:text-5xl xl:text-6xl tracking-tight font-semibold leading-tight md:leading-[1.08]">
               {hero.line1}
               <span className="block text-cyan-400 mt-2">{hero.line2}</span>
             </h1>
-            <p className="text-gray-400 text-lg md:text-xl max-w-lg">{hero.summary}</p>
+            <p className="text-gray-400 text-lg md:text-xl max-w-lg mx-auto md:mx-0 leading-relaxed">{hero.summary}</p>
           </div>
 
-          <div className="flex flex-wrap gap-4 pt-4">
+          <div className="flex flex-col items-center justify-center gap-3 pt-2 md:flex-row md:flex-wrap md:justify-start md:gap-4 md:pt-4">
             <motion.a
               href={personal.cvHref}
               download={personal.cvFileName}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-500 hover:bg-cyan-600 text-white rounded-lg transition-colors"
+              className="inline-flex w-full md:w-auto items-center justify-center gap-2 px-6 py-3.5 md:py-3 bg-cyan-500 hover:bg-cyan-600 text-white rounded-lg transition-colors"
             >
               <Download size={18} aria-hidden="true" />
               Download CV
@@ -109,14 +109,14 @@ export function Hero() {
               onClick={(event) => handleSmoothScroll(event, "#contact")}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-lg transition-colors"
+              className="inline-flex w-full md:w-auto items-center justify-center gap-2 px-6 py-3.5 md:py-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-lg transition-colors"
             >
               Contact Me
               <ArrowRight size={18} aria-hidden="true" />
             </motion.a>
           </div>
 
-          <div className="flex gap-4 pt-6">
+          <div className="flex justify-center gap-4 pt-2 md:justify-start md:pt-6">
             {socialLinks.map((social, index) => (
               <motion.a
                 key={social.label}
