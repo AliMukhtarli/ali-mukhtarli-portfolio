@@ -4,7 +4,7 @@ import { hero, personal } from "@/data/portfolio";
 import "./globals.css";
 
 const inter = Inter({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
 });
 

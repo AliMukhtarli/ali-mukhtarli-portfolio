@@ -127,11 +127,6 @@ export interface ProjectItem {
   liveUrl?: string;
 }
 
-/**
- * "Web Page" is the Positivius repository: a single HTML/CSS page whose
- * GitHub description calls it a first web page project. No repo is named Web Page.
- * None of these repositories publish a working live demo URL.
- */
 export const projects: ProjectItem[] = [
   {
     title: "Miyav",
@@ -144,14 +139,15 @@ export const projects: ProjectItem[] = [
     sourceUrl: "https://github.com/AliMukhtarli/Miyav",
   },
   {
-    title: "Positivius",
+    title: "GəlməGetirsinlər",
     description:
-      "A responsive one-page marketing site built with HTML and CSS. It includes navigation, a hero, services, case studies, call-to-action blocks, and a contact section, without a JavaScript framework or a build step.",
-    image: "/projects/positivius.png",
-    imageAlt: "Positivius marketing page",
+      "A React and Express storefront. The homepage is a product marketing layout for Gəlmə Gətirsinlər, with wishlist, cart, checkout, order confirmation, and order tracking pages. Accounts, carts, wishlists, and orders are stored in SQLite, and a guest cart is merged into the account cart after sign-in.",
+    image: "/projects/gelmeGetirsinler.png",
+    imageAlt: "GəlməGetirsinlər storefront homepage",
     imageFit: "cover",
-    tags: ["HTML", "CSS"],
-    sourceUrl: "https://github.com/AliMukhtarli/Positivius",
+    imagePosition: "left",
+    tags: ["React", "React Router", "Vite", "Node.js", "Express", "SQLite"],
+    sourceUrl: "https://github.com/AliMukhtarli/Marketing-Site",
   },
   {
     title: "NexChemical",
