@@ -114,7 +114,6 @@ export interface ProjectItem {
   imageAlt?: string;
   imageFit?: "cover" | "contain";
   imagePosition?: "center" | "left";
-  imageFrame?: "video" | "wide";
   tags: string[];
   sourceUrl: string;
   liveUrl?: string;
@@ -161,7 +160,7 @@ export const projects: ProjectItem[] = [
     image: "/projects/farah.png",
     imageAlt: "FARAH furniture website",
     imageFit: "cover",
-    imageFrame: "wide",
+    imagePosition: "left",
     tags: ["React", "React Router", "Vite", "Framer Motion", "GSAP"],
     sourceUrl: "https://github.com/AliMukhtarli/FARAH",
   },
@@ -219,12 +218,21 @@ export const leadership: TimelineItem[] = [
     organization: "RoboChallenge Azerbaijan",
   },
   {
-    title: "Volunteer",
-    organization: "Formula 1",
+    title: "Supervisor",
+    organization: "World Judo Championships 2026",
+    location: "Azerbaijan",
+    period: "2026",
+    achievements: [
+      "Worked as a Supervisor at the World Judo Championships held in Azerbaijan in 2026.",
+    ],
   },
   {
-    title: "Security & Crowd Control Team Member",
-    organization: "WUF13",
+    title: "Staff",
+    organization: "AFFA",
+    period: "Ongoing",
+    achievements: [
+      "Currently working as a Staff member at AFFA.",
+    ],
   },
 ];
 
