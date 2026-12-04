@@ -187,6 +187,8 @@ export const skillCategories: {
       { name: "Java", level: "Intermediate" },
       { name: "OOP", level: "Intermediate" },
       { name: "Android", level: "Beginner" },
+      { name: "Python", level: "Beginner" },
+      { name: "SQL / SQLite", level: "Beginner" },
     ],
   },
   {

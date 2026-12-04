@@ -4,6 +4,7 @@ import {
   Box,
   Chrome,
   Code2,
+  Database,
   Figma,
   GitBranch,
   Github,
@@ -15,6 +16,22 @@ import type { LucideIcon } from "lucide-react";
 import { skillCategories } from "@/data/portfolio";
 import { SectionHeader } from "./SectionHeader";
 import { SkillBadge } from "./SkillBadge";
+
+function PythonIcon({ size = 24, className }: { size?: number; className?: string }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M11.9 0c-5.4 0-5.1 2.3-5.1 2.3l.01 2.4h5.2v.7H4.4S.9 5.1.9 10.6c0 5.5 3 5.3 3 5.3h1.8v-2.5s-.1-3 3-3h5.3s2.9 0 2.9-2.8V2.8S16.6 0 11.9 0Zm-2.7 1.7a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM19.1 5.6v2.5s.1 3-3 3h-5.3s-2.9 0-2.9 2.8v4.5s-.1 2.8 4.6 2.8 4.8-2.3 4.8-2.3l-.01-2.4H12v-.7h7.5s3.5.4 3.5-5.1-3-5.3-3-5.3h-1.9Zm-2.6 9.9a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z" />
+    </svg>
+  );
+}
 
 function VsCodeIcon({ size = 24, className }: { size?: number; className?: string }) {
   return (
@@ -32,7 +49,7 @@ function VsCodeIcon({ size = 24, className }: { size?: number; className?: strin
   );
 }
 
-const skillIcons: Record<string, LucideIcon | typeof VsCodeIcon> = {
+const skillIcons: Record<string, LucideIcon | typeof VsCodeIcon | typeof PythonIcon> = {
   "HTML & CSS": Palette,
   JavaScript: Code2,
   React: Code2,
@@ -41,6 +58,8 @@ const skillIcons: Record<string, LucideIcon | typeof VsCodeIcon> = {
   Java: Code2,
   OOP: Box,
   Android: Smartphone,
+  Python: PythonIcon,
+  "SQL / SQLite": Database,
   Git: GitBranch,
   GitHub: Github,
   "VS Code": VsCodeIcon,
